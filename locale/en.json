@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Time-window guard",
+    "description": "Before sending an ordinary chat message during DeepSeek API peak hours, asks for confirmation; cancelling keeps the draft. Adds Scheduled send to the sidebar: it captures the current composer draft, workspace, model, and permission preset and sends at a chosen time while DSH is running. Scheduled send is on by default and can be turned off in Settings → Time-window guard. Text only; attachments are not supported."
+  }
+}
