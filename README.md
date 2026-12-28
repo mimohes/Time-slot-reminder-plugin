@@ -1,3 +1,5 @@
+该插件完全由deep seekAI制作
+
 # 时间段提示插件
 
 给 DeepSeek Harness（DSH）用的本地插件：DeepSeek API 高峰时段发消息前会先确认；左侧栏多一个 **定时发送**，可以把当前对话输入框里的草稿留到指定时间再发给 AI。
